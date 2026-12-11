@@ -9,7 +9,7 @@ Deterministic, standard library only.
 REVIEW = (
     "\u2605\u2605\u2605\u2606\u2606 Three stars: he 'taste-tests' my biscuits, "
     "steals the sunny square on the rug, but the 6 a.m. belly rubs and the "
-    "sock hoard under his bed keep me renewing my lease."
+    "sock hoard under his bed keep me coming back for more."
 )
 
 
