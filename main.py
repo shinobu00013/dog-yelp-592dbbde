@@ -8,8 +8,8 @@ Deterministic, standard library only.
 
 REVIEW = (
     "\u2605\u2605\u2605\u2606\u2606 Three stars: he 'taste-tests' my biscuits, "
-    "hogs the sunny spot by the window, but the 6 a.m. belly rubs and the "
-    "stolen-sock pile by his shoes keep me renewing my lease."
+    "steals the sunny square on the rug, but the 6 a.m. belly rubs and the "
+    "sock hoard under his bed keep me renewing my lease."
 )
 
 
